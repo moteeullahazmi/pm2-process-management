@@ -1,0 +1,23 @@
+{
+  "name": "process-managemnet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moteeullahazmi/process-managemnet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/moteeullahazmi/process-managemnet/issues"
+  },
+  "homepage": "https://github.com/moteeullahazmi/process-managemnet#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
